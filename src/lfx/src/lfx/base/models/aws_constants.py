@@ -99,6 +99,13 @@ AWS_MODELS_DETAILED = [
     create_model_metadata(
         provider="Amazon Bedrock", name="mistral.mistral-small-2402-v1:0", icon="Amazon", tool_calling=True
     ),
+    # OpenAI Open-Weight Models
+    create_model_metadata(
+        provider="Amazon Bedrock", name="gpt-oss-20b-1:0", icon="Amazon", tool_calling=True
+    ),
+    create_model_metadata(
+        provider="Amazon Bedrock", name="gpt-oss-120b-1:0", icon="Amazon", tool_calling=True
+    ),
 ]
 
 # Generate backwards-compatible list from the metadata

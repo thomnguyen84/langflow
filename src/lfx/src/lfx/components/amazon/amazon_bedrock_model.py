@@ -24,7 +24,8 @@ class AmazonBedrockComponent(LCModelComponent):
             display_name="Model ID",
             options=AWS_MODEL_IDs,
             value="anthropic.claude-3-haiku-20240307-v1:0",
-            info="List of available model IDs to choose from.",
+            combobox=True,
+            info="Select from the list or enter a custom Bedrock model ID (e.g., gpt-oss-20b-1:0, gpt-oss-120b-1:0).",
         ),
         SecretStrInput(
             name="aws_access_key_id",
