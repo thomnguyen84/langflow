@@ -5,17 +5,27 @@ from typing import TYPE_CHECKING, Any
 from lfx.components._importing import import_mod
 
 if TYPE_CHECKING:
+    from lfx.components.amazon.amazon_bedrock_converse import AmazonBedrockConverseComponent
     from lfx.components.amazon.amazon_bedrock_embedding import AmazonBedrockEmbeddingsComponent
+    from lfx.components.amazon.amazon_bedrock_gpt_oss import AmazonBedrockGPTOSSComponent
     from lfx.components.amazon.amazon_bedrock_model import AmazonBedrockComponent
     from lfx.components.amazon.s3_bucket_uploader import S3BucketUploaderComponent
 
 _dynamic_imports = {
+    "AmazonBedrockConverseComponent": "amazon_bedrock_converse",
     "AmazonBedrockEmbeddingsComponent": "amazon_bedrock_embedding",
+    "AmazonBedrockGPTOSSComponent": "amazon_bedrock_gpt_oss",
     "AmazonBedrockComponent": "amazon_bedrock_model",
     "S3BucketUploaderComponent": "s3_bucket_uploader",
 }
 
-__all__ = ["AmazonBedrockComponent", "AmazonBedrockEmbeddingsComponent", "S3BucketUploaderComponent"]
+__all__ = [
+    "AmazonBedrockComponent",
+    "AmazonBedrockConverseComponent",
+    "AmazonBedrockEmbeddingsComponent",
+    "AmazonBedrockGPTOSSComponent",
+    "S3BucketUploaderComponent",
+]
 
 
 def __getattr__(attr_name: str) -> Any:
